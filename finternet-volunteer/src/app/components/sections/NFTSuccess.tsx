@@ -3,14 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogHeader,
-  DialogTitle,
-  DialogClose, // ⬅️ new
-} from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogHeader } from "@/components/ui/dialog";
 import { MdArrowOutward } from "react-icons/md";
 import { SiLinkedin, SiX } from "react-icons/si";
 import { IoArrowDownCircleOutline } from "react-icons/io5";

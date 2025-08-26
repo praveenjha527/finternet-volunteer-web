@@ -24,7 +24,7 @@ export function Hero() {
         >
           <p className="px-4 sm:px-2 lg:px-0 text-muted-foreground text-sm sm:text-base lg:text-lg leading-relaxed">
             <div className="font-semibold text-foreground">
-              The Finternet is a collective effort and we're just getting
+              The Finternet is a collective effort and we&apos;re just getting
               started.
             </div>
             <div className="px-4 sm:px-2 lg:px-0 text-muted-foreground text-sm sm:text-base lg:text-lg leading-relaxed">
@@ -33,7 +33,7 @@ export function Hero() {
             </div>
           </p>
           <p className="px-4 sm:px-2 lg:px-0 text-muted-foreground text-sm sm:text-base lg:text-lg leading-relaxed">
-            Affirm your shared commitment to Finternet's core values.
+            Affirm your shared commitment to Finternet&apos;s core values.
           </p>
         </div>
 

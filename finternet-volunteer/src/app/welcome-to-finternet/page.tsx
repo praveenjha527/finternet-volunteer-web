@@ -3,7 +3,6 @@
 import { Button } from "@/components/ui/button";
 import { MdArrowOutward } from "react-icons/md";
 import Link from "next/link";
-import Image from "next/image";
 import { PageLayout } from "../components/layout/page-layout";
 
 export default function WelcomePage() {

@@ -32,7 +32,7 @@ export function VolunteerAgreementComplete() {
           <p
             className={` ${avenir.className} mb-8 text-gray-600 text-sm sm:text-base`}
           >
-            Let's link your wallet to receive your volunteer badge
+            Let&apos;s link your wallet to receive your volunteer badge
           </p>
 
           <Button

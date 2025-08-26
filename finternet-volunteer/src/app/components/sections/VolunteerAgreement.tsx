@@ -10,7 +10,7 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import { Calendar } from "@/components/ui/calendar";
-import { ArrowLeft, ArrowRight, CalendarIcon } from "lucide-react";
+import { CalendarIcon } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { format } from "date-fns";
@@ -26,8 +26,6 @@ export function VolunteerAgreement() {
   const [volunteerAddress, setVolunteerAddress] = useState("");
   const [volunteeremail, setVolunteerEmail] = useState("");
   const router = useRouter();
-
-  const steps = ["Agreement", "Connect Wallet", "Badge"];
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -68,7 +66,8 @@ export function VolunteerAgreement() {
                 {/* Date Selection */}
                 <div className="flex sm:flex-row flex-col sm:items-center gap-4">
                   <span className="text-gray-900 text-base">
-                    This Volunteer Agreement (the "Agreement") is made on
+                    This Volunteer Agreement (the &quot;Agreement&quot;) is made
+                    on
                   </span>
                   <Popover>
                     <PopoverTrigger asChild>
@@ -113,7 +112,8 @@ export function VolunteerAgreement() {
                       </span>
                       , a charitable organization having its registered address
                       at 251 Little Falls Drive, City of Wilmington 19808,
-                      County of New Castle, Delaware, USA, (the "Organisation"),
+                      County of New Castle, Delaware, USA, (the
+                      &quot;Organisation&quot;),
                     </p>
                   </div>
 
@@ -146,7 +146,7 @@ export function VolunteerAgreement() {
                         className="bg-[#DEEAFF] border-blue-200 focus:border-blue-400 focus:ring-blue-400 w-4/5"
                       />
                       <span className="text-gray-700 text-sm sm:text-base">
-                        (the "Volunteer").
+                        (the &quot;Volunteer&quot;).
                       </span>
                     </div>
                   </div>
@@ -159,9 +159,9 @@ export function VolunteerAgreement() {
                   <p className="mb-6 text-gray-700">
                     <span className="font-bold">Background:</span> The
                     Organisation is engaged in financial innovation and related
-                    activities ("Finternet's Mission"). The Volunteer wishes to
-                    contribute time and expertise pro bono to support
-                    Finternet's Mission. The parties acknowledge that this
+                    (&quot;Finternet&apos;s Mission&quot;). The Volunteer wishes
+                    to contribute time and expertise pro bono to support
+                    Finternet&apos;s Mission. The parties acknowledge that this
                     arrangement is not an employment relationship, but a
                     voluntary engagement.{" "}
                     <span className="font-bold">
@@ -524,7 +524,7 @@ export function VolunteerAgreement() {
                       compensation) and is not an employee, agent, partner, or
                       contractor of the Organisation. Both Parties acknowledge
                       that no employment contract or partnership is created by
-                      this Agreement. The Volunteer's services are donated
+                      this Agreement. The Volunteer&apos;s services are donated
                       freely with no expectation of payment, future employment,
                       or other reward.
                     </p>
@@ -534,7 +534,7 @@ export function VolunteerAgreement() {
                       </span>{" "}
                       The Volunteer is not entitled to any salary, stipend, or
                       benefits. This includes wages, holiday pay, health or life
-                      insurance, pension, workers' compensation coverage,
+                      insurance, pension, workers&apos; compensation coverage,
                       unemployment insurance, or any other employee-related
                       benefit in any jurisdiction. The Volunteer waives any
                       claim to such benefits and agrees not to assert any
@@ -575,8 +575,8 @@ export function VolunteerAgreement() {
                           3.1 Services Description:
                         </span>{" "}
                         The Volunteer agrees to provide the Services in support
-                        of Finternet's Mission. These Services may include, for
-                        example:
+                        of Finternet&apos;s Mission. These Services may include,
+                        for example:
                       </p>
                       <ul className="space-y-1 pl-6 list-disc">
                         <li>
@@ -614,7 +614,7 @@ export function VolunteerAgreement() {
                         3.2 No Obligation for All Tasks:
                       </span>{" "}
                       The Organisation may from time to time request the
-                      Volunteer's assistance with certain tasks or projects
+                      Volunteer&apos;s assistance with certain tasks or projects
                       within the above scope. The Volunteer has the right to
                       refuse any specific task that they reasonably believe they
                       lack the skill, resources, or comfort to perform, or which
